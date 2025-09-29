@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Gold - Domina el Mercado del Oro</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Aplicando la fuente Inter al cuerpo */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* Fondo blanco/gris muy claro */
+            color: #1a1a1a; /* Texto principal negro */
+        }
+        /* Animación sutil de fondo para el efecto de movimiento */
+        @keyframes subtle-move {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 100%; }
+        }
+
+        .animated-bg {
+            background-image: repeating-linear-gradient(
+                45deg,
+                #f7f7f7,
+                #f7f7f7 15px,
+                #e8e8e8 15px,
+                #e8e8e8 30px
+            );
+            background-size: 200% 200%;
+            animation: subtle-move 60s linear infinite; /* Movimiento lento y constante */
+        }
+
+        /* Estilo para el hover del botón de Hotmart (usando negro como contraste) */
+        .hotmart-button:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4); /* Sombra oscura para contraste */
+        }
+        /* Estilo de la tarjeta de video */
+        .video-card {
+            aspect-ratio: 16 / 9;
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid #ddd;
+            transition: transform 0.3s;
+        }
+        .video-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-900 animated-bg">
+
+    <!-- 1. Cabecera y Navegación -->
+    <header class="sticky top-0 z-50 bg-white bg-opacity-95 shadow-lg border-b border-gray-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Nombre -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-black text-gray-900">
+                        Trading Gold
+                    </h1>
+                </div>
+                <!-- Menú de Navegación (simple) -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-gray-900 font-medium transition duration-300">Inicio</a>
+                    <a href="#que-es" class="text-gray-600 hover:text-gray-900 font-medium transition duration-300">El Trading</a>
+                    <a href="#videos" class="text-gray-600 hover:text-gray-900 font-medium transition duration-300">Videos</a>
+                    <a href="#producto" class="px-3 py-1 bg-gray-900 rounded-full text-white font-semibold hover:bg-gray-700 transition duration-300">¡Curso Premium!</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Sección Hero (Inicio) -->
+        <section id="inicio" class="relative overflow-hidden pt-16 md:pt-24 pb-16 md:pb-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <h2 class="text-6xl sm:text-7xl lg:text-8xl font-extrabold mb-4 leading-tight text-gray-900">
+                    Domina el <span class="text-gray-600">Trading</span>
+                </h2>
+                <p class="text-xl sm:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto">
+                    Aprende a negociar con el activo más seguro y volátil del mundo: el Oro. Estrategias comprobadas, análisis técnico avanzado y gestión de riesgo.
+                </p>
+                <a href="#producto" class="inline-flex items-center justify-center px-8 py-3 border-2 border-gray-900 text-lg font-bold rounded-xl shadow-lg text-white bg-gray-900 hover:bg-gray-800 hotmart-button transition duration-300 transform">
+                    Descubre el Secreto del Trading con Oro
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. Sección ¿Qué es el Trading de Oro? -->
+        <section id="que-es" class="bg-white py-16 md:py-24 border-t border-b border-gray-200 shadow-inner">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl lg:text-5xl font-extrabold text-center mb-12 text-gray-900">
+                    Principios Fundamentales del <span class="text-gray-600">Trading</span>
+                </h3>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-gray-100 p-6 rounded-xl shadow-md border border-gray-300">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3 .895-3 2 1.343 2 3 2m-3-4h6m-9 1l2-2 4 4 4-4 2 2m-2-12l4 4m-2 2h-4"></path></svg>
+                        <h4 class="text-xl font-bold mb-3 text-gray-900">Análisis Técnico</h4>
+                        <p class="text-gray-600">Uso de gráficos, indicadores y patrones de precios para predecir movimientos futuros en el mercado de activos.</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-xl shadow-md border border-gray-300">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.92 12c.762 3.42 2.658 6.578 5.688 8.683a11.99 11.99 0 0011.08-8.683 12.001 12.001 0 00-1.789-5.992z"></path></svg>
+                        <h4 class="text-xl font-bold mb-3 text-gray-900">Gestión de Riesgo</h4>
+                        <p class="text-gray-600">Establecer límites de pérdida (Stop-Loss) y tamaños de posición adecuados para proteger el capital.</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-xl shadow-md border border-gray-300">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h4 class="text-xl font-bold mb-3 text-gray-900">Psicología</h4>
+                        <p class="text-gray-600">El control emocional, la disciplina y la consistencia son el 80% del éxito en la operativa diaria.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Sección de Videos Educativos -->
+        <section id="videos" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl lg:text-5xl font-extrabold text-center mb-16 text-gray-900">
+                    Videos de Trading <span class="text-gray-600">Esenciales</span>
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Video 1: Guía COMPLETA para principiantes -->
+                    <div class="video-card">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/8fN_7wXpW1M" title="¿Cómo empezar a hacer trading? Guía COMPLETA para principiantes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <!-- Video 2: 5 ESTRATEGIAS de TRADING más EFECTIVAS -->
+                    <div class="video-card">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/G_9s7mJ2R9k" title="LAS 5 ESTRATEGIAS de TRADING más EFECTIVAS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <!-- Video 3: ANÁLISIS TÉCNICO BÁSICO -->
+                    <div class="video-card">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/U3n1X4JgYt0" title="ANÁLISIS TÉCNICO BÁSICO: Patrones de Velas Japonesas y Soportes/Resistencias" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <!-- Video 4: Sobre el Trading de Oro -->
+                    <div class="video-card bg-gray-200">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/rP1Z1mS4kL4" title="Trading de ORO XAUUSD Estrategia para INICIAR 2024" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <!-- Video 5: Psicología del Trading -->
+                    <div class="video-card bg-gray-200">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/0S4x5yY9q2g" title="PSICOLOGIA DE TRADING, La clave del Éxito en el Trading" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <!-- Video 6: Gestión de Riesgo -->
+                    <div class="video-card bg-gray-200">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/oK275t4jRk4" title="GESTION DE RIESGO EN TRADING | APRENDE A CONTROLAR TUS RIESGOS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Sección de Producto Destacado (Hotmart CTA) -->
+        <section id="producto" class="bg-gray-900 py-16 md:py-20 rounded-t-3xl shadow-2xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-sm font-bold uppercase text-gray-200 mb-2 tracking-widest">OPORTUNIDAD ÚNICA DE FORMACIÓN</p>
+                <h3 class="text-4xl sm:text-5xl font-black text-white mb-4 leading-tight">
+                    El Programa #1 para <span class="text-gray-400">Trading en Oro</span>
+                </h3>
+                <p class="text-xl text-gray-300 mb-10 max-w-3xl mx-auto">
+                    Aprende las estrategias que utilizan los profesionales para capitalizar cada movimiento del mercado de metales preciosos.
+                </p>
+
+                <!-- Botón de Compra con el link de Hotmart -->
+                <a href="https://go.hotmart.com/I98760121X" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center px-12 py-4 border-4 border-white text-xl font-extrabold rounded-full text-gray-900 bg-white shadow-2xl hotmart-button transition duration-300 transform">
+                    ¡ACCESO INSTANTÁNEO AL CURSO!
+                    <svg class="w-6 h-6 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 9l3 3m0 0l-3 3m3-3H8m13 0a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </a>
+                <p class="mt-4 text-sm text-gray-400 font-medium">Pago 100% seguro a través de Hotmart.</p>
+            </div>
+        </section>
+
+        <!-- 6. Llamada a la Acción de Confianza -->
+        <section class="bg-gray-100 py-10 border-t border-b border-gray-300">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <svg class="w-10 h-10 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.92 12c.762 3.42 2.658 6.578 5.688 8.683a11.99 11.99 0 0011.08-8.683 12.001 12.001 0 00-1.789-5.992z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-700">Garantía de Satisfacción Hotmart</p>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg class="w-10 h-10 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-700">Acceso Inmediato 24/7</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="bg-white py-8 border-t border-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm text-gray-500 mb-2">
+                Disclaimer: El trading de oro conlleva un alto nivel de riesgo. La información proporcionada es solo para fines educativos.
+            </p>
+            <p class="text-sm text-gray-500">&copy; 2024 Trading Gold. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para hacer el scroll suave si se necesita -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
